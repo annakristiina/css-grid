@@ -65,11 +65,20 @@
                     <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Kotiinkuljetus">
 
                     <label for="lisattavaa">Kukkien hoito-ohjeita</label>
-                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Hoito-ohje">
+                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Hoito-ohje"><br>
 
+                    <label for="valitse">Mistä kuulit kukkakaupastamme?</label>
 
+                    <select name="valitse" id="valitse">
+                        <option value="some">Sosiaalinen media</option>
+                        <option value="ystava">Ystävältä tai tuttavalta</option>
+                        <option value="google">Googlesta</option>
+                        <option value="muu">Muualta</option>
+                    </select>
 
-                    <label for="palaute">Palaute:</label><br>
+                    <br>
+
+                    <label for="palaute">Viesti:</label>
                     <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
 
                     <input type="submit" value="Lähetä">
