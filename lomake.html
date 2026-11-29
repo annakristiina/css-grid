@@ -27,7 +27,7 @@
             </nav>
 
             <main>
-                <form action="lomake.php" method="post">
+                <form onsubmit="return false">
                     <label for="enimi">Etunimi:</label>
                     <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
 
@@ -44,9 +44,7 @@
                     <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
 
                     <input type="submit" value="Lähetä">
-
                 </form>
-
 
             </main>
 
