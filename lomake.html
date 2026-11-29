@@ -41,20 +41,33 @@
                     <label for="puhelin">Puhelinnumero:</label>
                     <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required><br><br>
 
-                    <p>Miten arvioisit kukkakauppamme valikoimaa?</p>
-                    <input type="radio" id="erinomainen" name="valikoima" value="Erinomainen">
+                    <p>Miten arvioisit kukkakauppamme valikoiman?</p><br>
                     <label for="erinomainen">Erinomainen</label>
+                    <input type="radio" id="erinomainen" name="valikoima" value="Erinomainen">
 
-                    <input type="radio" id="hyva" name="valikoima" value="Hyvä">
                     <label for="hyva">Hyvä</label>
-
-                    <input type="radio" id="kohtalainen" name="valikoima" value="Kohtalainen">
-                    <label for="kohtalainen">Kohtalainen</label>
-
-                    <input type="radio" id="vajaa" name="valikoima" value="Kaipaa lisää vaihtoehtoja">
-                    <label for="vajaa">Kaipaa lisää vaihtoehtoja</label><br>
-
+                    <input type="radio" id="hyva" name="valikoima" value="Hyvä">
                     
+                    <label for="kohtalainen">Kohtalainen</label>
+                    <input type="radio" id="kohtalainen" name="valikoima" value="Kohtalainen">
+                    
+                    <label for="vajaa">Kaipaa lisää vaihtoehtoja</label>
+                    <input type="radio" id="vajaa" name="valikoima" value="Kaipaa lisää vaihtoehtoja"><br><br>
+
+                    <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
+                    <label for="lisattavaa">Lisää viherkasveja</label>
+                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Viherkasvi">
+                    
+                    <label for="lisattavaa">Lisää leikkokukkia</label>
+                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Leikkokukka">
+
+                    <label for="lisattavaa">Kukkien kotiinkuljetusta</label>
+                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Kotiinkuljetus">
+
+                    <label for="lisattavaa">Kukkien hoito-ohjeita</label>
+                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Hoito-ohje">
+
+
 
                     <label for="palaute">Palaute:</label><br>
                     <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
