@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-        <div class="container" id="lomake">
+        <div class="container">
             <header>
                 <section class="header-alue">
                     <img src="kuvat/kukka_header.jpg" class="header-kuva" alt="Kukkakuva">
@@ -19,14 +19,34 @@
             </header>
             <nav aria-label="Päänavigaatio">
                 <ul>
-                    <li><a href="#koti"><i class="fa fa-home" aria-hidden="true"></i> Koti</a></li>
+                    <li><a href="index.html"><i class="fa fa-home" aria-hidden="true"></i> Koti</a></li>
                     <li><a href="#tuotteet"><i class="fa fa-shopping-bag" aria-hidden="true"></i> Tuotteet</a></li>
                     <li><a href="#yhteystiedot"><i class="fa fa-envelope" aria-hidden="true"></i> Yhteystiedot</a></li>
-                    <li><a href="#lomake"><i class="fa fa-user" aria-hidden="true"></i>Anna meille palautetta</a></li>
+                    <li><a href="#lomake"><i class="fa fa-user" aria-hidden="true"></i> Anna meille palautetta</a></li>
                 </ul>
             </nav>
 
             <main>
+                <form action="lomake.php" method="post">
+                    <label for="enimi">Etunimi:</label>
+                    <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
+
+                    <label for="snimi">Sukunimi:</label>
+                    <input type="text" id="snimi" name="snimi" placeholder="Sukunimi"><br><br>
+
+                    <label for="sahkoposti">Sähköposti:</label>
+                    <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi" required><br><br>
+
+                    <label for="puhelin">Puhelinnumero:</label>
+                    <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required><br><br>
+
+                    <label for="palaute">Palaute:</label><br>
+                    <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
+
+                    <input type="submit" value="Lähetä">
+
+                </form>
+
 
             </main>
 
