@@ -92,6 +92,12 @@ main {
     gap: 10px;
 }
 
+label {
+    display: inline-block;
+    width: 6em;
+    vertical-align: top;
+}
+
 .kortti-alue {
     background-color: #8fb5ea;
     padding: 10px;
