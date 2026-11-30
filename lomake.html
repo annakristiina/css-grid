@@ -28,7 +28,7 @@
 
             <main>
                 <h1>Palautetta? Toiveita? Ehdotuksia? Kerro meille!</h1>
-                <form onsubmit="return false">
+                <form onsubmit="lomake(); return false;">
                     <!-- lomake -->
                     <label for="enimi">Etunimi:</label>
                     <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
@@ -59,16 +59,16 @@
                     <!-- checkbox -->
                     <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
                     <label for="lisattavaa">Lisää viherkasveja</label>
-                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Viherkasvi">
+                    <input type="checkbox" id="viherkasvi" name="lisaa" value="Viherkasvi">
                     
                     <label for="lisattavaa">Lisää leikkokukkia</label>
-                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Leikkokukka">
+                    <input type="checkbox" id="leikkokukka" name="lisaa" value="Leikkokukka">
 
                     <label for="lisattavaa">Kukkien kotiinkuljetusta</label>
-                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Kotiinkuljetus">
+                    <input type="checkbox" id="kotiinkuljetus" name="lisaa" value="Kotiinkuljetus">
 
                     <label for="lisattavaa">Kukkien hoito-ohjeita</label>
-                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Hoito-ohje"><br>
+                    <input type="checkbox" id="hoito-ohje" name="lisaa" value="Hoito-ohje"><br>
 
                     <label for="valitse">Mistä kuulit kukkakaupastamme?</label>
 
@@ -93,23 +93,24 @@
                 <div id="vastaus"></div>
 
                 <script>
-                    let enimi = document.getElementById("enimi").value;
-                    let snimi = document.getElementById("snimi").value;
-                    let sahkoposti = document.getElementById("sahkoposti").value;
-                    let puhelin = document.getElementById("puhelin").value;
+                    function lomake() {
+                        let enimi = document.getElementById("enimi").value;
+                        let snimi = document.getElementById("snimi").value;
+                        let sahkoposti = document.getElementById("sahkoposti").value;
+                        let puhelin = document.getElementById("puhelin").value;
 
-                    let valikoima = document.querySelector('input[name="valikoima"]:checked');
-                    let lisaa = document.querySelector('input[name="lisaa"]:checked');
+                        let valikoima = document.querySelector('input[name="valikoima"]:checked');
+                        let lisaa = document.querySelectorAll('input[name="lisaa"]:checked');
 
-                    let valitse = document.getElementById("valitse").value;
+                        let valitse = document.getElementById("valitse").value;
 
-                    let palaute = document.getElementById("palaute").value;
+                        let palaute = document.getElementById("palaute").value;
 
-                    document.getElementById("vastaus").innerHTML = "<p>Kiitos, " + enimi + "!</p>" +
+                        document.getElementById("vastaus").innerHTML = "<p>Kiitos, " + enimi + "!</p>" +
                                                                     "<p>Vastaamme viestiisi: " + palaute + " mahdollisimman pian.</p>";
+                    }
                 </script>
 
-                
             </main>
 
             <footer>
