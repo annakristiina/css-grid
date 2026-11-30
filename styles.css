@@ -114,6 +114,13 @@ form {
     border-radius: 15px;
 }
 
+.vastauslaatikko p {
+    background-color: whitesmoke;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.5em;
+}
+
 .kortti-alue {
     background-color: #8fb5ea;
     padding: 10px;
