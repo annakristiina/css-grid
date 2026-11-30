@@ -66,7 +66,7 @@
                     <br>
 
                     <!-- checkbox -->
-                    <p>*Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
+                    <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
                         <label>
                             <input type="checkbox" name="lisaa" value="viherkasvi"> Lisää viherkasveja
                         </label>
@@ -94,8 +94,8 @@
                     <br>
 
                     <!-- viestikenttä -->
-                    <label for="palaute">Viesti:</label>
-                    <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän"></textarea><br><br>
+                    <label for="palaute">*Viesti:</label>
+                    <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
 
                     <input type="submit" value="Lähetä">
                     <input type="reset" value="Tyhjennä">
@@ -118,7 +118,7 @@
                         let palaute = document.getElementById("palaute").value;
 
                         document.getElementById("vastaus").innerHTML = "<p>Kiitos, " + enimi + "!</p>" +
-                                                                    "<p>Vastaamme viestiisi: " + palaute + " mahdollisimman pian.</p>";
+                                                                    "<p>Jos jätit meille sähköpostiosoitteesi, vastaamme viestiisi: " + palaute + " mahdollisimman pian.</p>";
                     }
                 </script>
 
