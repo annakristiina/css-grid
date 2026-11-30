@@ -220,6 +220,10 @@ footer {
         grid-template-rows: repeat(12, auto);
     }
 
+    .choice-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
     .korttikuva {
         height: auto;
         aspect-ratio: 3 / 2;

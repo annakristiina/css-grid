@@ -30,45 +30,51 @@
                 <h1>Palautetta? Toiveita? Ehdotuksia? Kerro meille!</h1>
                 <form onsubmit="lomake(); return false;">
                     <!-- lomake -->
-                    <label for="enimi">Etunimi:</label>
-                    <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
+                        <label for="enimi">Etunimi:</label>
+                        <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
 
-                    <label for="snimi">Sukunimi:</label>
-                    <input type="text" id="snimi" name="snimi" placeholder="Sukunimi"><br><br>
+                        <label for="snimi">Sukunimi:</label>
+                        <input type="text" id="snimi" name="snimi" placeholder="Sukunimi"><br><br>
 
-                    <label for="sahkoposti">Sähköposti:</label>
-                    <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi" required><br><br>
-
-                    <label for="puhelin">Puhelinnumero:</label>
-                    <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890"><br><br>
+                        <label for="sahkoposti">Sähköposti:</label>
+                        <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi" required><br><br>
+     
+                        <label for="puhelin">Puhelinnumero:</label>
+                        <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890"><br><br>
 
                     <!-- radio buttons -->
                     <p>Miten arvioisit kukkakauppamme valikoiman?</p><br>
-                    <label for="erinomainen">Erinomainen</label>
-                    <input type="radio" id="erinomainen" name="valikoima" value="Erinomainen">
 
-                    <label for="hyva">Hyvä</label>
-                    <input type="radio" id="hyva" name="valikoima" value="Hyvä">
-                    
-                    <label for="kohtalainen">Kohtalainen</label>
-                    <input type="radio" id="kohtalainen" name="valikoima" value="Kohtalainen">
-                    
-                    <label for="vajaa">Kaipaa lisää vaihtoehtoja</label>
-                    <input type="radio" id="vajaa" name="valikoima" value="Kaipaa lisää vaihtoehtoja"><br><br>
+                        <label>
+                            <input type="radio" name="valikoima" value="erinomainen"> Erinomainen
+                        </label>
+                        <label>
+                            <input type="radio" name="valikoima" value="hyvä"> Hyvä
+                        </label>
+                        <label>
+                            <input type="radio" name="valikoima" value="kohtalainen"> Kohtalainen
+                        </label>
+                        <label>
+                            <input type="radio" name="valikoima" value="lisää vaihtoehtoja"> Kaipaa lisää vaihtoehtoja
+                        </label>
+
+                    <br>
 
                     <!-- checkbox -->
                     <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
-                    <label for="lisattavaa">Lisää viherkasveja</label>
-                    <input type="checkbox" id="viherkasvi" name="lisaa" value="Viherkasvi">
-                    
-                    <label for="lisattavaa">Lisää leikkokukkia</label>
-                    <input type="checkbox" id="leikkokukka" name="lisaa" value="Leikkokukka">
-
-                    <label for="lisattavaa">Kukkien kotiinkuljetusta</label>
-                    <input type="checkbox" id="kotiinkuljetus" name="lisaa" value="Kotiinkuljetus">
-
-                    <label for="lisattavaa">Kukkien hoito-ohjeita</label>
-                    <input type="checkbox" id="hoito-ohje" name="lisaa" value="Hoito-ohje"><br>
+                        <label>
+                            <input type="checkbox" name="lisaa" value="viherkasvi"> Lisää viherkasveja
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lisaa" value="leikkokukka"> Lisää leikkokukkia
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lisaa" value="kotiinkuljetus"> Kukkien kotiinkuljetus
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lisaa" value="hoito-ohje"> Kukkien hoito-ohjeita
+                        </label>
+                    <br>
 
                     <label for="valitse">Mistä kuulit kukkakaupastamme?</label>
 
