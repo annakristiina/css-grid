@@ -40,7 +40,7 @@
                     <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi" required><br><br>
 
                     <label for="puhelin">Puhelinnumero:</label>
-                    <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required><br><br>
+                    <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890"><br><br>
 
                     <!-- radio buttons -->
                     <p>Miten arvioisit kukkakauppamme valikoiman?</p><br>
@@ -104,14 +104,8 @@
 
                     let palaute = document.getElementById("palaute").value;
 
-                    document.getElementById("vastaus").innerHTML = "<p><b>Etunimi:</b> " + enimi + "</p>" +
-                                                                    "<p><b>Sukunimi:</b> " + snimi + "</p" +
-                                                                    "<p><b>Sähköposti:</b " + sahkoposti + "</p>" +
-                                                                    "<p><b>Puhelin:</b>" + puhelin + "</p>" +
-                                                                    "<p><b>Arvio:</b>" + valikoima + "</p>" +
-                                                                    "<p><b>Mitä haluat lisää:</b>" + lisaa + "</p>" +
-                                                                    "<p><b>Mistä kuulit kaupastamme:</b>" + valitse + "</p>" +
-                                                                    "<p><b>Viestisi meille:</b>" + palaute + "</p>";
+                    document.getElementById("vastaus").innerHTML = "<p>Kiitos, " + enimi + "!</p>" +
+                                                                    "<p>Vastaamme viestiisi: " + palaute + " mahdollisimman pian.</p>";
                 </script>
 
             </main>
