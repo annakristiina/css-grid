@@ -29,6 +29,7 @@
             <main>
                 <h1>Palautetta? Toiveita? Ehdotuksia? Kerro meille!</h1>
                 <form onsubmit="return false">
+                    <!-- lomake -->
                     <label for="enimi">Etunimi:</label>
                     <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br><br>
 
@@ -41,6 +42,7 @@
                     <label for="puhelin">Puhelinnumero:</label>
                     <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required><br><br>
 
+                    <!-- radio buttons -->
                     <p>Miten arvioisit kukkakauppamme valikoiman?</p><br>
                     <label for="erinomainen">Erinomainen</label>
                     <input type="radio" id="erinomainen" name="valikoima" value="Erinomainen">
@@ -54,21 +56,23 @@
                     <label for="vajaa">Kaipaa lisää vaihtoehtoja</label>
                     <input type="radio" id="vajaa" name="valikoima" value="Kaipaa lisää vaihtoehtoja"><br><br>
 
+                    <!-- checkbox -->
                     <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
                     <label for="lisattavaa">Lisää viherkasveja</label>
-                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Viherkasvi">
+                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Viherkasvi">
                     
                     <label for="lisattavaa">Lisää leikkokukkia</label>
-                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Leikkokukka">
+                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Leikkokukka">
 
                     <label for="lisattavaa">Kukkien kotiinkuljetusta</label>
-                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Kotiinkuljetus">
+                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Kotiinkuljetus">
 
                     <label for="lisattavaa">Kukkien hoito-ohjeita</label>
-                    <input type="checkbox" id="lisattavaa" name="lisattavaa" value="Hoito-ohje"><br>
+                    <input type="checkbox" id="lisattavaa" name="lisaa" value="Hoito-ohje"><br>
 
                     <label for="valitse">Mistä kuulit kukkakaupastamme?</label>
 
+                    <!-- alasvetovalikko -->
                     <select name="valitse" id="valitse">
                         <option value="some">Sosiaalinen media</option>
                         <option value="ystava">Ystävältä tai tuttavalta</option>
@@ -78,11 +82,37 @@
 
                     <br>
 
+                    <!-- viestikenttä -->
                     <label for="palaute">Viesti:</label>
                     <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
 
                     <input type="submit" value="Lähetä">
                 </form>
+
+                <div id="vastaus"></div>
+
+                <script>
+                    let enimi = document.getElementById("enimi").value;
+                    let snimi = document.getElementById("snimi").value;
+                    let sahkoposti = document.getElementById("sahkoposti").value;
+                    let puhelin = document.getElementById("puhelin").value;
+
+                    let valikoima = document.querySelector('input[name="valikoima"]:checked');
+                    let lisaa = document.querySelector('input[name="lisaa"]:checked');
+
+                    let valitse = document.getElementById("valitse").value;
+
+                    let palaute = document.getElementById("palaute").value;
+
+                    document.getElementById("vastaus").innerHTML = "<p><b>Etunimi:</b> " + enimi + "</p>" +
+                                                                    "<p><b>Sukunimi:</b> " + snimi + "</p" +
+                                                                    "<p><b>Sähköposti:</b " + sahkoposti + "</p>" +
+                                                                    "<p><b>Puhelin:</b>" + puhelin + "</p>" +
+                                                                    "<p><b>Arvio:</b>" + valikoima + "</p>" +
+                                                                    "<p><b>Mitä haluat lisää:</b>" + lisaa + "</p>" +
+                                                                    "<p><b>Mistä kuulit kaupastamme:</b>" + valitse + "</p>" +
+                                                                    "<p><b>Viestisi meille:</b>" + palaute + "</p>";
+                </script>
 
             </main>
 
