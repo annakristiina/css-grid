@@ -68,16 +68,16 @@
                     <!-- checkbox -->
                     <p>*Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
                         <label>
-                            <input type="checkbox" name="lisaa" value="viherkasvi"> Lisää viherkasveja
+                            <input type="checkbox" name="lisaa" value="Lisää viherkasveja"> Lisää viherkasveja
                         </label>
                         <label>
-                            <input type="checkbox" name="lisaa" value="leikkokukka"> Lisää leikkokukkia
+                            <input type="checkbox" name="lisaa" value="Lisää leikkokukkia"> Lisää leikkokukkia
                         </label>
                         <label>
-                            <input type="checkbox" name="lisaa" value="kotiinkuljetus"> Kukkien kotiinkuljetus
+                            <input type="checkbox" name="lisaa" value="Kukkien kotiinkuljetusta"> Kukkien kotiinkuljetus
                         </label>
                         <label>
-                            <input type="checkbox" name="lisaa" value="hoito-ohje"> Kukkien hoito-ohjeita
+                            <input type="checkbox" name="lisaa" value="Kukkien hoito-ohjeita"> Kukkien hoito-ohjeita
                         </label>
                     <br>
 
@@ -85,10 +85,10 @@
 
                     <!-- alasvetovalikko -->
                     <select name="valitse" id="valitse">
-                        <option value="some">Sosiaalinen media</option>
-                        <option value="ystava">Ystävältä tai tuttavalta</option>
-                        <option value="google">Googlesta</option>
-                        <option value="muu">Muualta</option>
+                        <option value="Sosiaalinen media">Sosiaalisesta mediasta</option>
+                        <option value="Ystävä tai tuttava">Ystävältä tai tuttavalta</option>
+                        <option value="Google">Googlesta</option>
+                        <option value="Muu">Muualta</option>
                     </select>
 
                     <br>
@@ -104,24 +104,35 @@
                 <div id="vastaus" class="vastauslaatikko"></div>
 
                 <script>
+
                     function lomake() {
                         let enimi = document.getElementById("enimi").value;
                         let snimi = document.getElementById("snimi").value;
                         let sahkoposti = document.getElementById("sahkoposti").value;
                         let puhelin = document.getElementById("puhelin").value;
 
-                        let valikoima = document.querySelector('input[name="valikoima"]:checked');
+                        let valikoima = document.querySelector('input[name="valikoima"]:checked').value;
                         let lisaa = document.querySelectorAll('input[name="lisaa"]:checked');
+
+                        let vastaukset = "";
+
+                        for (let i = 0; i < lisaa.length; i++) {
+                            vastaukset += lisaa[i].value;
+                        }
 
                         let valitse = document.getElementById("valitse").value;
 
                         let palaute = document.getElementById("palaute").value;
 
-                        document.getElementById("vastaus").innerHTML = "<p>Kiitos, " + enimi + " " + snimi + "!</p>" +
-                                                                        "<p>Sähköpostiosoitteesi: " + sahkoposti + "</p>" +
-                                                                        "<p>Puhelinnumerosi: " + puhelin + "</p>" +
-                                                                    "<p>Vastaamme viestiisi: " + "'" + palaute + "'" + " mahdollisimman pian.</p>";
+                        document.getElementById("vastaus").innerHTML =  "<p>Kiitos, " + enimi + " " + snimi + "!</p>" +
+                                                                        "<br><p>Sähköpostiosoitteesi: " + sahkoposti + "</p>" +
+                                                                        "<br><p>Puhelinnumerosi: " + puhelin + "</p>" +
+                                                                        "<br><p>Arvioit kauppamme valikoiman: " + valikoima + ".</p>" +
+                                                                        "<br><p>Toivoit kauppaamme vaihtoehtoa: " + vastaukset + ".</p>" +
+                                                                        "<br><p>Kuulit kaupastamme lähteestä: " + valitse + ".</p>" + 
+                                                                        "<br><p>Vastaamme viestiisi: " + "'" + palaute + "'" + " mahdollisimman pian.</p>";
                     }
+                    
                 </script>
 
             </main>
