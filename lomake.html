@@ -29,23 +29,26 @@
             <main>
                 <h1>Palautetta? Toiveita? Ehdotuksia? Kerro meille!</h1>
                 <form onsubmit="lomake(); return false;">
+
                     <!-- lomake -->
-                        <label for="enimi">*Etunimi:</label>
-                        <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br>
+                     <p>Tähdellä merkityt kentät ovat pakollisia. Jos haluat vastauksen viestiisi, täytäthän myös sähköpostiosoitteesi.</p><br>
+                        
+                    <label for="enimi">*Etunimi:</label>
+                    <input type="text" id="enimi" name="enimi" placeholder="Etunimi" required><br>
 
-                        <label for="snimi">Sukunimi:</label>
-                        <input type="text" id="snimi" name="snimi" placeholder="Sukunimi"><br>
+                    <label for="snimi">Sukunimi:</label>
+                    <input type="text" id="snimi" name="snimi" placeholder="Sukunimi"><br>
 
-                        <label for="sahkoposti">Sähköposti:</label>
-                        <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi"><br>
+                    <label for="sahkoposti">Sähköposti:</label>
+                    <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi"><br>
      
-                        <label for="puhelin">Puhelinnumero:</label>
-                        <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{7}" placeholder="Anna numero muodossa 040-1234567">
+                    <label for="puhelin">Puhelinnumero:</label>
+                    <input type="tel" id="puhelin" name="puhelin" pattern="[0-9]{3}-[0-9]{7}" placeholder="Anna numero muodossa 040-1234567"><br>
 
-                        <p>Tähdellä merkityty kentät ovat pakollisia. Jos haluat vastauksen viestiisi, täytäthän myös sähköpostiosoitteesi.</p><br>
+                        
 
                     <!-- radio buttons -->
-                    <p>Miten arvioisit kukkakauppamme valikoiman?</p><br>
+                    <p>*Miten arvioisit kukkakauppamme valikoiman?</p><br>
 
                         <label>
                             <input type="radio" name="valikoima" value="erinomainen"> Erinomainen
@@ -63,7 +66,7 @@
                     <br>
 
                     <!-- checkbox -->
-                    <p>Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
+                    <p>*Mitä tuotteita tai palveluita toivoisit kukkakauppamme valikoimaan?</p><br>
                         <label>
                             <input type="checkbox" name="lisaa" value="viherkasvi"> Lisää viherkasveja
                         </label>
@@ -78,7 +81,7 @@
                         </label>
                     <br>
 
-                    <label for="valitse">Mistä kuulit kukkakaupastamme?</label>
+                    <label for="valitse">*Mistä kuulit kukkakaupastamme?</label>
 
                     <!-- alasvetovalikko -->
                     <select name="valitse" id="valitse">
@@ -92,7 +95,7 @@
 
                     <!-- viestikenttä -->
                     <label for="palaute">Viesti:</label>
-                    <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän" required></textarea><br><br>
+                    <textarea id="palaute" name="palaute" rows="4" cols="50" placeholder="Kirjoita viestisi tähän"></textarea><br><br>
 
                     <input type="submit" value="Lähetä">
                     <input type="reset" value="Tyhjennä">
